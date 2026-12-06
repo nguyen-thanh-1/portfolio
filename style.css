@@ -383,14 +383,9 @@ html[data-lang="vi"] .lang-opt[data-opt="vi"] { color: var(--accent-ink); }
 .portrait::after { bottom: -6px; right: -6px; border-left: 0; border-top: 0; border-bottom-right-radius: 6px; }
 
 .hero-figure figcaption {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
     margin-top: 14px;
     color: var(--ink-3);
 }
-.hero-figure figcaption span:first-child { color: var(--accent-ink); white-space: nowrap; }
-.hero-figure figcaption span:last-child { text-align: right; }
 
 /* ---------- Key results ---------- */
 .results { padding-bottom: clamp(24px, 4vw, 40px); }
@@ -863,8 +858,6 @@ a.result:hover .result-go { transform: translateX(3px); color: var(--accent-ink)
     .brand-name { font-size: 0.88rem; }
     .header-inner { gap: 12px; }
     .hero-figure { max-width: 230px; }
-    .hero-figure figcaption { flex-direction: column; gap: 2px; }
-    .hero-figure figcaption span:last-child { text-align: left; }
     .result { padding: 20px 14px; }
     .result::before { left: 14px; }
     .result-label { font-size: 0.8rem; }
