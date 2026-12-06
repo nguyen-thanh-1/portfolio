@@ -426,7 +426,27 @@ html[data-lang="vi"] .lang-opt[data-opt="vi"] { color: var(--accent-ink); }
     font-variant-numeric: tabular-nums;
     color: var(--ink);
 }
-.result-label { font-size: 0.86rem; color: var(--ink-2); max-width: 28ch; }
+.result-label { font-size: 0.86rem; color: var(--ink-2); max-width: 30ch; }
+a.result { transition: background-color .2s ease; }
+a.result:hover { background: var(--bg-sunk); }
+.result-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+    font-size: 0.72rem;
+    color: var(--accent-ink);
+}
+.result-go { color: var(--ink-3); transition: transform .2s var(--ease), color .2s ease; }
+a.result:hover .result-go { transform: translateX(3px); color: var(--accent-ink); }
+.result-unit {
+    font-family: var(--font-sans);
+    font-size: 1.05rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    color: var(--ink-2);
+    margin-left: 8px;
+}
 
 /* ---------- Sections ---------- */
 .section { padding-top: clamp(72px, 10vw, 120px); }

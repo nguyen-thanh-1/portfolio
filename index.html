@@ -115,22 +115,26 @@
         <!-- ============ KEY RESULTS ============ -->
         <section class="wrap results" aria-label="Key results">
             <div class="results-grid">
-                <div class="result reveal">
+                <a class="result reveal" href="#p-face">
+                    <span class="result-tag mono">Face Verification <span class="result-go" aria-hidden="true">→</span></span>
                     <span class="result-num"><span class="count" data-to="97.97" data-dec="2">97.97</span>%</span>
-                    <span class="result-label"><span data-l="en">face-verification accuracy on 8,500 unseen identities</span><span data-l="vi">độ chính xác xác thực khuôn mặt trên 8.500 danh tính chưa thấy</span></span>
-                </div>
-                <div class="result reveal">
+                    <span class="result-label"><span data-l="en">accuracy on 8,500 people the model never saw during training</span><span data-l="vi">độ chính xác trên 8.500 người mà mô hình chưa từng thấy khi huấn luyện</span></span>
+                </a>
+                <a class="result reveal" href="#p-diffusion">
+                    <span class="result-tag mono">Tiny-Diffusion <span class="result-go" aria-hidden="true">→</span></span>
                     <span class="result-num">−<span class="count" data-to="74">74</span>%</span>
-                    <span class="result-label"><span data-l="en">UNet parameters vs. Stable Diffusion baseline</span><span data-l="vi">tham số UNet so với baseline Stable Diffusion</span></span>
-                </div>
-                <div class="result reveal">
+                    <span class="result-label"><span data-l="en">model size: 52M parameters vs. 203M in the standard Stable Diffusion UNet</span><span data-l="vi">kích thước mô hình: 52M tham số so với 203M của UNet Stable Diffusion tiêu chuẩn</span></span>
+                </a>
+                <a class="result reveal" href="#p-diffusion">
+                    <span class="result-tag mono">Tiny-Diffusion <span class="result-go" aria-hidden="true">→</span></span>
                     <span class="result-num">−<span class="count" data-to="51">51</span>%</span>
-                    <span class="result-label"><span data-l="en">training time, 290 vs. 595 minutes</span><span data-l="vi">thời gian huấn luyện, 290 so với 595 phút</span></span>
-                </div>
-                <div class="result reveal">
-                    <span class="result-num"><span class="count" data-to="3">3</span></span>
-                    <span class="result-label"><span data-l="en">RL algorithms implemented from scratch in PyTorch/NumPy</span><span data-l="vi">thuật toán RL tự cài đặt từ đầu bằng PyTorch/NumPy</span></span>
-                </div>
+                    <span class="result-label"><span data-l="en">training time (290 vs. 595 min) while scoring the best CLIPScore</span><span data-l="vi">thời gian huấn luyện (290 so với 595 phút) mà vẫn đạt CLIPScore cao nhất</span></span>
+                </a>
+                <a class="result reveal" href="#experience">
+                    <span class="result-tag mono">RL Research · Wisdom <span class="result-go" aria-hidden="true">→</span></span>
+                    <span class="result-num"><span class="count" data-to="3">3</span><span class="result-unit"><span data-l="en">algorithms</span><span data-l="vi">thuật toán</span></span></span>
+                    <span class="result-label"><span data-l="en">Q-Learning, Policy Gradient &amp; MDP planning, written from scratch without RL libraries</span><span data-l="vi">Q-Learning, Policy Gradient &amp; MDP planning, tự viết từ đầu không dùng thư viện RL</span></span>
+                </a>
             </div>
         </section>
 
@@ -167,7 +171,7 @@
             </header>
 
             <!-- Project: Financial RAG -->
-            <article class="project reveal">
+            <article class="project reveal" id="p-rag">
                 <div class="project-body">
                     <p class="project-meta mono">AIC Lab, FPT University · 02/2026 – 05/2026 · <span data-l="en">Team of 3</span><span data-l="vi">Nhóm 3 người</span></p>
                     <h3 class="project-title">Financial Analysis RAG Pipeline</h3>
@@ -198,7 +202,7 @@
             </article>
 
             <!-- Project: Tiny-Diffusion -->
-            <article class="project project-flip reveal">
+            <article class="project project-flip reveal" id="p-diffusion">
                 <div class="project-body">
                     <p class="project-meta mono">FPT University · 10/2025 – 12/2025 · <span data-l="en">First author</span><span data-l="vi">Tác giả chính</span></p>
                     <h3 class="project-title">Text-to-Sketch via Tiny-Diffusion</h3>
@@ -234,7 +238,7 @@
             </article>
 
             <!-- Project: Face verification -->
-            <article class="project reveal">
+            <article class="project reveal" id="p-face">
                 <div class="project-body">
                     <p class="project-meta mono">06/2026 – 08/2026 · <span data-l="en">Owned end-to-end</span><span data-l="vi">Phụ trách toàn bộ</span></p>
                     <h3 class="project-title">Face Verification Module</h3>
