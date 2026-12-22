@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nguyễn Thiện Thanh — AI Engineer</title>
-    <meta name="description" content="Nguyễn Thiện Thanh — AI Engineer building LLM & RAG systems, lightweight diffusion models and face verification. Final-year AI student at FPT University.">
-    <meta name="keywords" content="Nguyen Thien Thanh, AI Engineer, LLM Engineer, Retrieval-Augmented Generation, RAG, Generative AI, Diffusion Models, Computer Vision, Face Verification, ArcFace, Reinforcement Learning, PyTorch, FastAPI">
+    <meta name="description" content="Nguyễn Thiện Thanh — AI Engineer building LLM & RAG systems, 4-bit CNN quantization, lightweight diffusion models and face verification. Final-year AI student at FPT University.">
+    <meta name="keywords" content="Nguyen Thien Thanh, AI Engineer, LLM Engineer, Retrieval-Augmented Generation, RAG, Generative AI, Diffusion Models, Model Quantization, Post-Training Quantization, Computer Vision, Face Verification, ArcFace, Reinforcement Learning, PyTorch, FastAPI">
     <meta name="author" content="Nguyen Thien Thanh">
     <meta name="theme-color" content="#07090A">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Nguyễn Thiện Thanh — AI Engineer">
-    <meta property="og:description" content="LLM & RAG systems, lightweight diffusion models and face verification.">
+    <meta property="og:description" content="LLM & RAG systems, model quantization, lightweight diffusion models and face verification.">
     <meta property="og:image" content="assets/logo-512.png">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=202612061200">
+    <link rel="stylesheet" href="style.css?v=202612222350">
     <script>
         /* Apply saved theme / language before paint to avoid a flash */
         (function () {
@@ -87,8 +87,8 @@
                     <span data-l="vi">Tôi xây <em>hệ thống LLM</em>, mô hình sinh &amp; pipeline thị giác máy tính — và đo lường chúng nghiêm túc.</span>
                 </h1>
                 <p class="hero-lead reveal">
-                    <span data-l="en">Final-year Artificial Intelligence student at FPT University. First author of a lightweight diffusion paper, builder of a financial RAG pipeline, and trainer of a face-verification model tested on 8,500 unseen identities.</span>
-                    <span data-l="vi">Sinh viên năm cuối ngành Trí tuệ nhân tạo tại FPT University. Tác giả chính của nghiên cứu diffusion gọn nhẹ, xây pipeline RAG cho phân tích tài chính, và tự huấn luyện mô hình xác thực khuôn mặt kiểm thử trên 8.500 danh tính chưa từng thấy.</span>
+                    <span data-l="en">Final-year Artificial Intelligence student at FPT University. First author of a 4-bit quantization paper accepted at TAIMMA 2027 and of a lightweight diffusion paper, builder of a financial RAG pipeline, and trainer of a face-verification model tested on 8,500 unseen identities.</span>
+                    <span data-l="vi">Sinh viên năm cuối ngành Trí tuệ nhân tạo tại FPT University. Tác giả chính của bài báo lượng tử hóa 4-bit được chấp nhận tại TAIMMA 2027 và nghiên cứu diffusion gọn nhẹ, xây pipeline RAG cho phân tích tài chính, và tự huấn luyện mô hình xác thực khuôn mặt kiểm thử trên 8.500 danh tính chưa từng thấy.</span>
                 </p>
                 <div class="hero-actions reveal">
                     <a href="#work" class="btn btn-primary">
@@ -114,6 +114,11 @@
         <!-- ============ KEY RESULTS ============ -->
         <section class="wrap results" aria-label="Key results">
             <div class="results-grid">
+                <a class="result reveal" href="#p-rakq">
+                    <span class="result-tag mono">RAKQ · TAIMMA 2027 <span class="result-go" aria-hidden="true">→</span></span>
+                    <span class="result-num"><span class="count" data-to="68.7" data-dec="1">68.7</span>%</span>
+                    <span class="result-label"><span data-l="en">ImageNet top-1 for RepLKNet-31B with 4-bit weights, up from 8.3% with per-channel quantization</span><span data-l="vi">ImageNet top-1 của RepLKNet-31B với trọng số 4-bit, tăng từ 8,3% khi dùng per-channel quantization</span></span>
+                </a>
                 <a class="result reveal" href="#p-face">
                     <span class="result-tag mono">Face Verification <span class="result-go" aria-hidden="true">→</span></span>
                     <span class="result-num"><span class="count" data-to="97.97" data-dec="2">97.97</span>%</span>
@@ -128,11 +133,6 @@
                     <span class="result-tag mono">Tiny-Diffusion <span class="result-go" aria-hidden="true">→</span></span>
                     <span class="result-num">−<span class="count" data-to="51">51</span>%</span>
                     <span class="result-label"><span data-l="en">training time (290 vs. 595 min) while scoring the best CLIPScore</span><span data-l="vi">thời gian huấn luyện (290 so với 595 phút) mà vẫn đạt CLIPScore cao nhất</span></span>
-                </a>
-                <a class="result reveal" href="#experience">
-                    <span class="result-tag mono">RL Research · Wisdom <span class="result-go" aria-hidden="true">→</span></span>
-                    <span class="result-num"><span class="count" data-to="3">3</span><span class="result-unit"><span data-l="en">algorithms</span><span data-l="vi">thuật toán</span></span></span>
-                    <span class="result-label"><span data-l="en">Q-Learning, Policy Gradient &amp; MDP planning, written from scratch without RL libraries</span><span data-l="vi">Q-Learning, Policy Gradient &amp; MDP planning, tự viết từ đầu không dùng thư viện RL</span></span>
                 </a>
             </div>
         </section>
@@ -150,9 +150,9 @@
                     <p><span data-l="en">Retrieval pipelines with query routing, automated indexing, semantic caching and input/output guardrails — built to keep cost and latency down without losing compliance.</span><span data-l="vi">Pipeline truy xuất với query routing, indexing tự động, semantic cache và guardrails đầu vào/đầu ra — giảm chi phí và độ trễ mà vẫn giữ ràng buộc compliance.</span></p>
                 </article>
                 <article class="focus reveal">
-                    <span class="focus-tag mono">Diffusion · Vision</span>
+                    <span class="focus-tag mono">Diffusion · Vision · Quantization</span>
                     <h3><span data-l="en">Generative &amp; vision models</span><span data-l="vi">Mô hình sinh &amp; thị giác</span></h3>
-                    <p><span data-l="en">Designing and training models end-to-end: a 52M-parameter text-to-sketch UNet and an ArcFace face-verification model trained on ~5M images.</span><span data-l="vi">Thiết kế và huấn luyện mô hình từ đầu đến cuối: UNet text-to-sketch 52M tham số và mô hình xác thực khuôn mặt ArcFace huấn luyện trên ~5 triệu ảnh.</span></p>
+                    <p><span data-l="en">Training and compressing models: a 52M-parameter text-to-sketch UNet, an ArcFace face-verification model trained on ~5M images, and data-free 4-bit quantization for large-kernel CNNs.</span><span data-l="vi">Huấn luyện và nén mô hình: UNet text-to-sketch 52M tham số, mô hình xác thực khuôn mặt ArcFace huấn luyện trên ~5 triệu ảnh, và lượng tử hóa 4-bit không cần dữ liệu cho CNN kernel lớn.</span></p>
                 </article>
                 <article class="focus reveal">
                     <span class="focus-tag mono">Research · Evaluation</span>
@@ -184,14 +184,14 @@
                     <ul class="tags" aria-label="Technologies"><li>RAG</li><li>LLM</li><li>Embeddings</li><li>Semantic cache</li><li>Guardrails</li><li>FastAPI</li><li>Pydantic AI</li><li>LiteLLM</li></ul>
                 </div>
                 <div class="diagram" role="img" aria-label="Pipeline: query passes an input guardrail and semantic cache, a router sends it to retrieval or directly to the LLM, then an output guardrail returns the answer.">
-                    <p class="diagram-caption mono">fig_02 · <span data-l="en">request path</span><span data-l="vi">luồng xử lý</span></p>
+                    <p class="diagram-caption mono">fig_01 · <span data-l="en">request path</span><span data-l="vi">luồng xử lý</span></p>
                     <ol class="flow">
                         <li class="node"><span class="node-k">Query</span></li>
                         <li class="node"><span class="node-k">Input guardrail</span><span class="node-d">compliance check</span></li>
                         <li class="node"><span class="node-k">Semantic cache</span><span class="node-d"><span data-l="en">hit → return cached answer</span><span data-l="vi">trúng cache → trả kết quả cũ</span></span></li>
                         <li class="node node-accent"><span class="node-k">Query router</span><span class="node-d"><span data-l="en">does this need retrieval?</span><span data-l="vi">có cần truy xuất không?</span></span></li>
                         <li class="node node-split">
-                            <div class="branch"><span class="node-k">Retrieval</span><span class="node-d">PDF → chunk → embed → top-k</span></div>
+                            <div class="branch"><span class="node-k">Retrieval</span><span class="node-d">PDF → chunk → embed</span></div>
                             <div class="branch branch-muted"><span class="node-k">Direct</span><span class="node-d"><span data-l="en">skip retrieval</span><span data-l="vi">bỏ qua truy xuất</span></span></div>
                         </li>
                         <li class="node"><span class="node-k">LLM 7B–9B</span></li>
@@ -200,8 +200,55 @@
                 </div>
             </article>
 
+            <!-- Project: RAKQ -->
+            <article class="project project-flip reveal" id="p-rakq">
+                <div class="project-body">
+                    <p class="project-meta mono"><span data-l="en">First author</span><span data-l="vi">Tác giả chính</span> · <span data-l="en">Accepted, TAIMMA 2027</span><span data-l="vi">Được chấp nhận tại TAIMMA 2027</span></p>
+                    <h3 class="project-title">Region-Aware Kernel Quantization (RAKQ)</h3>
+                    <p class="project-summary"><span data-l="en">Compresses large-kernel CNNs to 4-bit weights after training, without data, by fixing the layers that break first. Tested on four networks with 7×7 to 31×31 kernels, on all 50,000 ImageNet validation images.</span><span data-l="vi">Nén CNN kernel lớn xuống trọng số 4-bit sau huấn luyện, không cần dữ liệu, bằng cách xử lý đúng những lớp hỏng trước tiên. Kiểm thử trên bốn mạng có kernel từ 7×7 đến 31×31, với toàn bộ 50.000 ảnh validation của ImageNet.</span></p>
+                    <ul class="project-points">
+                        <li><span data-l="en"><strong>Problem.</strong> Trained large kernels are far from uniform: centre weights are 18–76× larger than the border. With one step size per channel, 59–87% of the weights round to zero at 4 bits. Quantizing only these layers, 1–10% of the weights, costs RepLKNet-31B 23 points.</span><span data-l="vi"><strong>Vấn đề.</strong> Trọng số trong kernel lớn rất không đều: ở tâm lớn hơn ở viền 18–76 lần. Khi mỗi kênh chỉ có một step size, 59–87% trọng số bị làm tròn về 0 ở 4-bit. Chỉ lượng tử hóa riêng các lớp này, vốn chiếm 1–10% trọng số, đã làm RepLKNet-31B mất 23 điểm.</span></li>
+                        <li><span data-l="en"><strong>Method.</strong> RAKQ clusters kernel positions by magnitude into up to four regions (1-D k-means) and gives each channel its own step size per region. It needs no data and no retraining.</span><span data-l="vi"><strong>Phương pháp.</strong> RAKQ gom các vị trí trong kernel theo độ lớn thành tối đa bốn vùng (k-means một chiều), rồi cho mỗi kênh một step size riêng ở từng vùng. Không cần dữ liệu, không cần huấn luyện lại.</span></li>
+                        <li><span data-l="en"><strong>RAKQ-Split, for accuracy.</strong> Cuts the loss from 4-bit large-kernel layers to at most 0.21 points on all four networks. With all weights at 4 bits, RepLKNet-31B rises from 8.3% to 68.7%.</span><span data-l="vi"><strong>RAKQ-Split, ưu tiên độ chính xác.</strong> Giảm mức mất mát của các lớp kernel lớn 4-bit xuống tối đa 0,21 điểm trên cả bốn mạng. Khi mọi trọng số đều ở 4-bit, RepLKNet-31B tăng từ 8,3% lên 68,7%.</span></li>
+                        <li><span data-l="en"><strong>RAKQ-P2, for deployment.</strong> Power-of-two step sizes keep each layer a single INT8 convolution: no added latency and at most 0.02 MB extra. RepLKNet-31B shrinks from 303 MB to 39 MB.</span><span data-l="vi"><strong>RAKQ-P2, ưu tiên triển khai.</strong> Step size theo lũy thừa của 2 giúp mỗi lớp vẫn là một phép tích chập INT8: không tăng độ trễ, tốn thêm tối đa 0,02 MB. RepLKNet-31B giảm từ 303 MB xuống 39 MB.</span></li>
+                        <li><span data-l="en"><strong>With learned rounding.</strong> Combined with AdaRound, RAKQ-Split keeps all four 4-bit networks within 0.24–2.53 points of full precision (FP32 activations).</span><span data-l="vi"><strong>Kết hợp learned rounding.</strong> Dùng cùng AdaRound, RAKQ-Split giữ cả bốn mạng 4-bit chỉ kém bản gốc 0,24–2,53 điểm (activation FP32).</span></li>
+                    </ul>
+                    <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>Post-training quantization</li><li>INT8</li><li>ONNX Runtime</li><li>AdaRound</li><li>timm</li><li>ImageNet</li></ul>
+                </div>
+                <div class="diagram">
+                    <p class="diagram-caption mono">table_01 · <span data-l="en">ImageNet top-1 (%), only large-kernel layers at 4 bits</span><span data-l="vi">ImageNet top-1 (%), chỉ lớp kernel lớn ở 4-bit</span></p>
+                    <table class="score-table score-table-wide">
+                        <thead><tr><th scope="col">Model</th><th scope="col" class="num">FP32</th><th scope="col" class="num">Baseline</th><th scope="col" class="num">Split</th></tr></thead>
+                        <tbody>
+                            <tr><td>ConvNeXt-T</td><td class="num">82.05</td><td class="num">80.41</td><td class="num num-best">82.03</td></tr>
+                            <tr><td>FastViT-SA12</td><td class="num">80.85</td><td class="num">75.12</td><td class="num num-best">80.80</td></tr>
+                            <tr><td>UniRepLKNet-T</td><td class="num">83.20</td><td class="num">76.96</td><td class="num num-best">83.11</td></tr>
+                            <tr><td>RepLKNet-31B</td><td class="num">83.48</td><td class="num">60.44</td><td class="num num-best">83.27</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="diagram-caption mono">table_02 · <span data-l="en">ImageNet top-1 (%), all weights at 4 bits</span><span data-l="vi">ImageNet top-1 (%), mọi trọng số ở 4-bit</span></p>
+                    <table class="score-table score-table-wide">
+                        <thead><tr><th scope="col">Model</th><th scope="col" class="num">Baseline</th><th scope="col" class="num">P2</th><th scope="col" class="num">Split</th></tr></thead>
+                        <tbody>
+                            <tr><td>ConvNeXt-T</td><td class="num">79.53</td><td class="num">81.21</td><td class="num num-best">81.30</td></tr>
+                            <tr><td>RepLKNet-31B</td><td class="num">8.26</td><td class="num">52.40</td><td class="num num-best">68.73</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="table-note"><span data-l="en">Baseline: per-channel quantization. In table_02 the first and last layers stay at 8 bits.</span><span data-l="vi">Baseline: per-channel quantization. Ở table_02, lớp đầu và lớp cuối giữ ở 8-bit.</span></p>
+                    <p class="diagram-caption mono">fig_02 · <span data-l="en">method</span><span data-l="vi">phương pháp</span></p>
+                    <ol class="flow flow-compact">
+                        <li class="node"><span class="node-k"><span data-l="en">Trained large kernel</span><span data-l="vi">Kernel lớn đã huấn luyện</span></span><span class="node-d"><span data-l="en">mean |w| at each position</span><span data-l="vi">|w| trung bình tại từng vị trí</span></span></li>
+                        <li class="node node-accent"><span class="node-k"><span data-l="en">Group by magnitude</span><span data-l="vi">Gom vùng theo độ lớn</span></span><span class="node-d"><span data-l="en">k-means · up to 4 regions</span><span data-l="vi">k-means · tối đa 4 vùng</span></span></li>
+                        <li class="node node-split">
+                            <div class="branch"><span class="node-k">RAKQ-Split</span><span class="node-d"><span data-l="en">free step size per region</span><span data-l="vi">step size tự do mỗi vùng</span></span></div>
+                            <div class="branch"><span class="node-k">RAKQ-P2</span><span class="node-d"><span data-l="en">power-of-two · one INT8 conv</span><span data-l="vi">lũy thừa của 2 · một INT8 conv</span></span></div>
+                        </li>
+                    </ol>
+                </div>
+            </article>
+
             <!-- Project: Tiny-Diffusion -->
-            <article class="project project-flip reveal" id="p-diffusion">
+            <article class="project reveal" id="p-diffusion">
                 <div class="project-body">
                     <p class="project-meta mono">FPT University · 10/2025 – 12/2025 · <span data-l="en">First author</span><span data-l="vi">Tác giả chính</span></p>
                     <h3 class="project-title">Text-to-Sketch via Tiny-Diffusion</h3>
@@ -216,7 +263,7 @@
                     <a class="text-link" href="https://github.com/nguyen-thanh-1/stable_diffusion_for_text-to-sketch" target="_blank" rel="noopener"><span data-l="en">View source on GitHub</span><span data-l="vi">Xem mã nguồn trên GitHub</span> ↗</a>
                 </div>
                 <div class="diagram">
-                    <p class="diagram-caption mono">table_01 · CLIPScore <span data-l="en">(higher is better)</span><span data-l="vi">(càng cao càng tốt)</span></p>
+                    <p class="diagram-caption mono">table_03 · CLIPScore <span data-l="en">(higher is better)</span><span data-l="vi">(càng cao càng tốt)</span></p>
                     <table class="score-table">
                         <thead><tr><th scope="col">Model</th><th scope="col" class="num">CLIPScore</th></tr></thead>
                         <tbody>
@@ -237,7 +284,7 @@
             </article>
 
             <!-- Project: Face verification -->
-            <article class="project reveal" id="p-face">
+            <article class="project project-flip reveal" id="p-face">
                 <div class="project-body">
                     <p class="project-meta mono">06/2026 – 08/2026 · <span data-l="en">Owned end-to-end</span><span data-l="vi">Phụ trách toàn bộ</span></p>
                     <h3 class="project-title">Face Verification Module</h3>
@@ -250,7 +297,7 @@
                     <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>iResNet-50</li><li>ArcFace</li><li>Metric learning</li><li>Anti-spoofing</li></ul>
                 </div>
                 <div class="diagram">
-                    <p class="diagram-caption mono">table_02 · <span data-l="en">test set, 8,500 unseen identities</span><span data-l="vi">tập test, 8.500 danh tính mới</span></p>
+                    <p class="diagram-caption mono">table_04 · <span data-l="en">test set, 8,500 unseen identities</span><span data-l="vi">tập test, 8.500 danh tính mới</span></p>
                     <dl class="metric-list">
                         <div><dt>Accuracy</dt><dd>97.97%</dd></div>
                         <div><dt>Precision</dt><dd>99.28%</dd></div>
@@ -260,10 +307,10 @@
                     </dl>
                     <p class="diagram-caption mono">fig_04 · <span data-l="en">verification path</span><span data-l="vi">luồng xác thực</span></p>
                     <ol class="flow flow-compact">
-                        <li class="node"><span class="node-k">Aligned face</span></li>
+                        <li class="node"><span class="node-k">Face image</span></li>
                         <li class="node node-accent"><span class="node-k">iResNet-50</span><span class="node-d">82.8M params</span></li>
                         <li class="node"><span class="node-k">512-D embedding</span><span class="node-d">ArcFace margin 0.1 → 0.5 rad</span></li>
-                        <li class="node"><span class="node-k">Cosine similarity</span><span class="node-d">→ match / no match</span></li>
+                        <li class="node"><span class="node-k">Compare embeddings</span><span class="node-d">→ match / no match</span></li>
                     </ol>
                 </div>
             </article>
@@ -285,13 +332,6 @@
                             <p class="role-desc"><span data-l="en">Designed a RAG pipeline for financial analysis on 7B–9B LLMs in a team of three: query router, automated PDF indexing, semantic cache and dual guardrails.</span><span data-l="vi">Thiết kế pipeline RAG cho phân tích tài chính trên LLM 7B–9B trong nhóm 3 người: query router, indexing PDF tự động, semantic cache và guardrails kép.</span></p>
                         </div>
                     </li>
-                    <li class="role reveal">
-                        <p class="role-date mono">05/2025 – 02/2026</p>
-                        <div>
-                            <h3 class="role-title">AI Engineer Intern <span class="role-org">· Wisdom Company</span></h3>
-                            <p class="role-desc"><span data-l="en">Reinforcement learning research. Implemented Q-Learning, Policy Gradient and MDP-based planning from scratch in PyTorch/NumPy without RL libraries, validated agents on benchmark environments, and defined the team's roadmap for later agent-training phases.</span><span data-l="vi">Nghiên cứu Reinforcement Learning. Tự cài đặt Q-Learning, Policy Gradient và MDP-based planning bằng PyTorch/NumPy không dùng thư viện RL, kiểm thử agent trên môi trường benchmark và xây roadmap cho các giai đoạn huấn luyện agent tiếp theo.</span></p>
-                        </div>
-                    </li>
                 </ol>
 
                 <aside class="edu reveal">
@@ -300,12 +340,12 @@
                     <p class="edu-school">FPT University · Ho Chi Minh City</p>
                     <dl class="edu-facts">
                         <div><dt><span data-l="en">Years</span><span data-l="vi">Thời gian</span></dt><dd>2023 – 2027</dd></div>
-                        <div><dt>GPA</dt><dd>3.45 / 4.0</dd></div>
+                        <div><dt>GPA</dt><dd>3.67 / 4.0</dd></div>
                     </dl>
                     <p class="edu-label mono"><span data-l="en">Recognition</span><span data-l="vi">Thành tích</span></p>
                     <ul class="honors">
                         <li><span data-l="en">Third Prize, University-level Science Research Competition</span><span data-l="vi">Giải Ba, Nghiên cứu Khoa học cấp Trường</span> <span class="muted">12/2025</span></li>
-                        <li><span data-l="en">Honorable Student of Trimester</span><span data-l="vi">Sinh viên xuất sắc học kỳ</span> <span class="muted">Spring · Summer · Fall 2025</span></li>
+                        <li><span data-l="en">Excellent Student of Trimester</span><span data-l="vi">Sinh viên xuất sắc học kỳ</span> <span class="muted">Fall 2025 · Summer &amp; Fall 2026</span></li>
                     </ul>
                 </aside>
             </div>
@@ -320,7 +360,7 @@
             <div class="skills-grid">
                 <div class="skill-group reveal">
                     <h3 class="mono">Machine learning</h3>
-                    <ul><li>PyTorch</li><li>Transformers</li><li>Diffusion models</li><li>Computer vision</li><li>Reinforcement learning</li><li>Scikit-learn</li></ul>
+                    <ul><li>PyTorch</li><li>Transformers</li><li>Diffusion models</li><li>Computer vision</li><li>Reinforcement learning</li><li>Model quantization</li><li>Scikit-learn</li></ul>
                 </div>
                 <div class="skill-group reveal">
                     <h3 class="mono">LLM &amp; agents</h3>
@@ -384,6 +424,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=202612061200"></script>
+    <script src="script.js?v=202612222350"></script>
 </body>
 </html>

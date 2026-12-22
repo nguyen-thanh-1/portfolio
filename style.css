@@ -624,7 +624,7 @@ a.result:hover .result-go { transform: translateX(3px); color: var(--accent-ink)
     background: var(--bg);
 }
 .branch-muted { border-style: dashed; color: var(--ink-2); }
-.flow-compact .node { padding: 8px 12px; }
+.flow-compact .node:not(.node-split) { padding: 8px 12px; }
 
 .score-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 .score-table th {
@@ -638,6 +638,10 @@ a.result:hover .result-go { transform: translateX(3px); color: var(--accent-ink)
 }
 .score-table td { padding: 9px 0; border-bottom: 1px solid var(--line); }
 .score-table .num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--font-mono); }
+.score-table-wide .num { padding-left: 12px; }
+.table-note { margin-top: 10px; font-size: 0.8rem; color: var(--ink-3); }
+.project-points strong { font-weight: 600; color: var(--ink); }
+.score-table .num-best { font-weight: 600; color: var(--accent-ink); }
 .score-table .row-best td { font-weight: 600; color: var(--accent-ink); }
 .score-table .row-best td:first-child::before { content: '▸ '; }
 .score-table .muted { font-weight: 400; font-size: 0.8rem; }
